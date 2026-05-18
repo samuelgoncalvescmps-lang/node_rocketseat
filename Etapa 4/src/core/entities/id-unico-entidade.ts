@@ -1,17 +1,17 @@
-import { randomUUID } from "node:crypto"
+import { randomUUID } from 'node:crypto'
 
 export class IdUnicoEntidade {
-    private valor: string
+  private valor: string
 
-    toString() {
-        return this.valor
-    }
+  toString() {
+    return this.valor
+  }
 
-    toValue() {
-        return this.valor
-    }
+  toValue() {
+    return this.valor
+  }
 
-    constructor(valor?: string) {
-        this.valor = valor ?? randomUUID()
-    }
+  constructor(valor?: string) {
+    this.valor = valor ?? randomUUID()
+  }
 }
